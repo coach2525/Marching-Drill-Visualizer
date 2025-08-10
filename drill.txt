@@ -1,0 +1,67 @@
+# This is SAMPLE
+Title:2025
+Inst:BD3
+# Start Pos
+S -3 -20
+## Music 1 [AMPARITO ROCA - JAIME TEXIDOR]
+### Intro
+H6
+MT8
+MM12 to 3 1
+LMTP90°4
+### Parade
+FM24
+3RP90°4
+FM20
+### 2nd Corner
+FM12
+MM4 to 3 2
+RMTP90°0
+FM28
+MM8 to 0 -2
+### 3rd Corner
+FM12
+RMTP90°2
+FM2
+FM16
+MM8 to 1 4
+### 4th Corner
+MT16
+FM4
+1RP90°4
+FM16
+RMTP90°0
+MM4 to -1 -3
+H12
+MM4 to 1 0
+FM28
+LMTP90°4
+### U-Turn
+FM24
+1RP180°4
+FM24
+MT2
+LMTP90°4
+H3
+## Music 2 [Piano Sonata No. 8 in C minor, Op. 13"Pathétique": Ⅱ. Adagio cantabile - LUDWIG VAN BEETHOVEN]
+MM12 to 0 -8
+MM4 to 3 -2
+RM8
+H8
+MT33
+## Music 3 [ODE TO JOY - LUDWIG VAN BEETHOVEN]
+MM12 to 5 8
+MT4
+MM16 to 0 -8
+MM12 to 0 -8
+MM12 to 0 -8
+MM16 to 0 -8
+MT20
+LMTP90°4
+### Company
+RSL16
+MM16 to 4 0
+RMTP90°4
+MT28
+MT4
+MM12 to -8 1
